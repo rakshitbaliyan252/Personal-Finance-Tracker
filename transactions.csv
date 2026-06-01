@@ -1,0 +1,35 @@
+date,type,category,amount,note
+2025-03-01,income,Salary,30000,March salary
+2025-03-05,expense,Rent,8000,Monthly rent
+2025-03-07,expense,Food,1200,Groceries
+2025-03-10,expense,Transport,600,Metro + auto
+2025-03-12,income,Freelance,5000,Logo design project
+2025-03-15,expense,Food,850,Zomato orders
+2025-03-18,expense,Entertainment,500,Movie tickets
+2025-03-20,expense,Shopping,2200,Clothes
+2025-03-22,expense,Health,450,Pharmacy
+2025-03-25,expense,Education,999,Udemy course
+2025-03-28,expense,Food,700,Cafe + snacks
+2025-04-01,income,Salary,30000,April salary
+2025-04-03,expense,Rent,8000,Monthly rent
+2025-04-06,expense,Food,1350,Groceries
+2025-04-08,income,Freelance,7000,Website development
+2025-04-10,expense,Transport,750,Cab + metro
+2025-04-13,expense,Entertainment,900,Netflix + OTT
+2025-04-16,expense,Food,1100,Swiggy + dining out
+2025-04-19,expense,Shopping,1800,Books + accessories
+2025-04-21,expense,Health,600,Doctor visit
+2025-04-24,expense,Education,1499,Coursera subscription
+2025-04-27,expense,Food,600,Weekend outing
+2025-05-01,income,Salary,30000,May salary
+2025-05-03,expense,Rent,8000,Monthly rent
+2025-05-05,expense,Food,1400,Groceries
+2025-05-07,income,Freelance,4000,Dashboard design
+2025-05-09,expense,Transport,500,Metro pass
+2025-05-11,expense,Entertainment,600,Concert ticket
+2025-05-14,expense,Food,950,Zomato
+2025-05-17,expense,Shopping,2500,New clothes
+2025-05-19,expense,Health,350,Medicines
+2025-05-22,expense,Education,799,YouTube Premium + course
+2025-05-25,expense,Food,800,Birthday dinner
+2025-05-27,income,Freelance,3000,Social media graphics
